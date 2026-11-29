@@ -1,0 +1,17 @@
+job_role_key,job_title,department_key,job_level,salary_band_min,salary_band_max
+1,Software Engineer,1,Junior,45000,90000
+2,Senior Software Engineer,1,Senior,90000,170000
+3,Tech Lead,1,Lead,160000,260000
+4,Data Analyst,1,Junior,40000,85000
+5,Sales Executive,2,Junior,30000,65000
+6,Sales Manager,2,Manager,80000,150000
+7,HR Executive,3,Junior,30000,60000
+8,HR Manager,3,Manager,85000,150000
+9,Accountant,4,Junior,30000,70000
+10,Finance Manager,4,Manager,100000,180000
+11,Marketing Executive,5,Junior,32000,70000
+12,Marketing Manager,5,Manager,90000,160000
+13,Operations Associate,6,Junior,25000,55000
+14,Operations Manager,6,Manager,85000,155000
+15,Support Agent,7,Junior,22000,45000
+16,Support Team Lead,7,Lead,50000,95000
