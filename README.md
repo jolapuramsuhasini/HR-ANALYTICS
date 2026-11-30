@@ -1,4 +1,4 @@
-# HR Analytics – Employee Attrition & Workforce Analysis
+# HR Analytics 
 
 ## 1. Project Overview
 
